@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE bookshelf SYSTEM "expleML.dtd">
+<?xml-stylesheet type="text/xsl" href="bookshelf_xslt.xsl"?>
+<bookshelf>
+	<book id="b0" genre="fantasy">
+		<title>Gardens of The Moon <!--The first book of the series--></title>
+		<author>Steven Erikson</author>
+		<status>Read</status>
+		<hot>0</hot>
+	</book>
+
+	<book id="b1" genre="sci-fi">
+		<title>Mercy of the Gods</title>
+		<author>James S. A. Corey</author>
+		<status>Read</status>
+		<hot>1</hot>
+	</book>
+
+	<book id="b2" genre="fantasy">
+		<title>The Hedge Knight</title>
+		<author>George R. R. Martin</author>
+		<status>Read</status>
+		<hot>1</hot>
+	</book>
+
+	<book id="b3" genre="pop-sci">
+		<title>A Brief History of Time</title>
+		<author>Stephen Hawkins</author>
+		<status>Unread</status>
+		<hot>0</hot>
+	</book>
+
+	<book id="b5" genre="pop-sci">
+		<title>The Selfish Gene</title>
+		<author>Richard Dawkin</author>
+		<status>Unread</status>
+		<hot>0</hot>
+	</book>
+
+	<book id="b6" genre="pop-sci">
+		<title>We Have No Idea</title>
+		<author>Daniel Whiteson and Jorge Cham</author>
+		<status>Unread</status>
+		<hot>1</hot>
+	</book>
+</bookshelf>
+
+

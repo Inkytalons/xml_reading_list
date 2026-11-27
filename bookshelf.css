@@ -1,0 +1,112 @@
+@media (max-width: 600px) {
+    body {
+        background-color: rgb(248, 222, 187);
+        display: flex;
+    }
+
+    #main {
+        /* border: #800020 2px solid; */
+        padding: 5px;
+    }
+
+    #list {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: start;
+    }
+}
+
+@media (min-width: 650px){
+    body {
+        background-color: rgb(248, 222, 187);
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    
+    
+    #main {
+        border: #800020 2px solid;
+        padding: 10%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    #list {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+}
+
+h1 {
+    color: #68011b;
+}
+
+.titles {
+    padding-bottom: 10px;
+}
+
+
+/*? Attempt to construct a bookshelf with divs ?*/
+/* .beams {
+    background-color: #800020;
+    width: 15px;
+    margin: 5px;
+    position: relative;
+}
+
+#topBeam {
+    transform: translateX(250px) rotateZ(90deg);
+    height: 540px;
+}
+
+#firstShelf {
+    transform: translateX(250px) rotateZ(90deg);
+    height: 540px;
+    position: absolute;
+    top: 300px;
+}
+
+#secondShelf {
+    transform: translateX(250px) rotateZ(90deg);
+    height: 540px;
+    position: absolute;
+    top: 510px;
+}
+
+#bottomBeam {
+    transform: translateX(250px) rotateZ(90deg);
+    height: 540px;
+    bottom: 550px;
+}
+
+#rightBeam {
+    height: 545px;
+    left: 512px;
+    bottom: 270px;
+}
+
+#leftBeam {
+    height: 550px;
+    bottom: 1370px;
+    right: 20px;
+}
+
+.fantasy {
+    position: absolute;
+    top: 450px;
+}
+
+.book {
+    height: 30px;
+    width: 400px;
+    background-color: whitesmoke;
+    border: black 2px solid;
+} */
+
